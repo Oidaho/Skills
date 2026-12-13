@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="286" viewBox="0 0 1200 286" role="img" aria-labelledby="title description">
+  <title id="title">Oidaho · Agent Skills</title>
+  <desc id="description">A blue prompt key and a gold sparkle key on a miniature keyboard.</desc>
+  <defs>
+    <radialGradient id="desk" cx="78%" cy="35%" r="74%">
+      <stop stop-color="#213e57"/>
+      <stop offset=".58" stop-color="#122337"/>
+      <stop offset="1" stop-color="#0e1a2b"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.25" fill="#9ec6e2" opacity=".25"/>
+    </pattern>
+    <linearGradient id="shell" x2=".28" y2="1">
+      <stop stop-color="#637389"/>
+      <stop offset=".12" stop-color="#48586e"/>
+      <stop offset=".92" stop-color="#28384d"/>
+      <stop offset="1" stop-color="#39495e"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#26354a"/>
+      <stop offset=".09" stop-color="#45576d"/>
+      <stop offset=".19" stop-color="#253447"/>
+      <stop offset=".87" stop-color="#18263b"/>
+      <stop offset=".95" stop-color="#304259"/>
+      <stop offset="1" stop-color="#172336"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".35" y2="1">
+      <stop stop-color="#bbf4ff"/>
+      <stop offset="1" stop-color="#66cbfa"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".35" y2="1">
+      <stop stop-color="#ffeb9e"/>
+      <stop offset="1" stop-color="#ffc74d"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1200" height="286" rx="22"/>
+    </clipPath>
+    <path id="cross" d="M-8 0H8M0-8V8" fill="none" stroke="#92bdda" stroke-width="2"/>
+    <path id="wire" d="M905 54C894-9 985 48 1020-25"/>
+    <g id="cap">
+      <path d="M-70-65Q-68-87-47-87H47Q68-87 70-65L83 47Q87 83 56 83H-56Q-87 83-83 47Z"
+            stroke="#0a1424" stroke-width="5"/>
+      <path d="M-64 25L-79 62Q-85 48-76-5L-68-63Z" fill="#fff" opacity=".24"/>
+      <path d="M64 25L79 62Q85 48 76-5L68-63Z" fill="#081329" opacity=".22"/>
+      <path d="M-74 69Q-70 77-55 77H55Q70 77 74 69" fill="none" stroke="#0a1424" stroke-opacity=".2" stroke-width="3"/>
+    </g>
+    <g id="shine" fill="none" stroke-linecap="round">
+      <path d="M-65-43V-64Q-65-84-43-84H43Q57-84 62-75" stroke="#fff" stroke-width="4" opacity=".75"/>
+      <path d="M-62 28Q-58 40-43 40H43Q59 40 63 28" stroke="#fff" stroke-width="3" opacity=".35"/>
+    </g>
+    <path id="spark" d="M0-40C6-11 11-6 38 0 11 6 6 11 0 40-6 11-11 6-38 0-11-6-6-11 0-40Z"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="286" fill="url(#desk)"/>
+    <rect x="594" width="606" height="286" fill="url(#grid)"/>
+    <g opacity=".65">
+      <use xlink:href="#cross" x="627" y="33"/>
+      <use xlink:href="#cross" x="627" y="253"/>
+      <use xlink:href="#cross" x="1155" y="33"/>
+      <use xlink:href="#cross" x="1155" y="253"/>
+    </g>
+
+    <!-- Wordmark -->
+    <g transform="translate(70 63)">
+      <path d="M0 10 20 0 40 10 20 20Z" fill="#8adeff"/>
+      <path d="M0 18 20 28 40 18V25L20 35 0 25Z" fill="#ffd367"/>
+      <text x="58" y="26" fill="#c8dcec" font-family="Consolas, Menlo, monospace"
+            font-size="24" font-weight="bold" letter-spacing="5">OIDAHO</text>
+    </g>
+    <text x="64" y="203" fill="#f7faff" font-family="Arial, Helvetica, sans-serif"
+          font-size="98" font-weight="bold" letter-spacing="-4">Agent Skills</text>
+
+    <!-- Braided lead and socket -->
+    <g fill="none">
+      <use xlink:href="#wire" stroke="#0a1424" stroke-width="24"/>
+      <use xlink:href="#wire" stroke="#62778a" stroke-width="15"/>
+      <use xlink:href="#wire" stroke="#30455b" stroke-width="15" stroke-dasharray="3 4"/>
+      <use xlink:href="#wire" stroke="#c6def2" stroke-width="3" opacity=".4" transform="translate(-2 -4)"/>
+    </g>
+    <g transform="translate(900 132) rotate(-11) scale(.78)">
+      <rect x="7" y="-120" width="38" height="34" rx="7" fill="#40566c" stroke="#0a1424" stroke-width="5"/>
+      <path d="M13-111H39M13-104H39" stroke="#1b2b40" stroke-width="4"/>
+
+      <!-- Case -->
+      <rect x="-198" y="-62" width="400" height="211" rx="40" fill="#060f21" opacity=".45"/>
+      <rect x="-197" y="-78" width="394" height="210" rx="36" fill="url(#rim)" stroke="#081121" stroke-width="6"/>
+      <path d="M-194 88Q-193 118-160 118H160Q193 118 194 88" fill="none" stroke="#0b172b" stroke-width="3"/>
+      <rect x="-197" y="-100" width="394" height="207" rx="36" fill="url(#shell)" stroke="#0a1424" stroke-width="5"/>
+      <rect x="-193" y="-96" width="386" height="199" rx="32" fill="none" stroke="#a3b6cb" stroke-opacity=".52" stroke-width="2"/>
+      <rect x="-178" y="-86" width="356" height="176" rx="26" fill="#0c1727" stroke="#182a40" stroke-width="5"/>
+      <path d="M-149 121V128M-140 121V128M-131 121V128M-122 121V128M-113 121V128" stroke="#09152b" stroke-width="4"/>
+      <path d="M119 124H128" stroke="#83e4ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M141 124H150" stroke="#ffda71" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- Prompt and sparkle keys -->
+      <g transform="translate(-88)">
+        <use xlink:href="#cap" fill="#288ec7"/>
+        <rect x="-68" y="-87" width="136" height="130" rx="23" fill="url(#blue)" stroke="#469fc9" stroke-width="2"/>
+        <use xlink:href="#shine"/>
+        <path d="M-35-47-10-22-35 3M5 3H36" fill="none" stroke="#0e2c47"
+              stroke-linecap="round" stroke-linejoin="round" stroke-width="11"/>
+      </g>
+      <g transform="translate(88)">
+        <use xlink:href="#cap" fill="#df8c26"/>
+        <rect x="-68" y="-87" width="136" height="130" rx="23" fill="url(#gold)" stroke="#eda537" stroke-width="2"/>
+        <use xlink:href="#shine"/>
+        <g transform="translate(-5 -20)" fill="#352a25">
+          <use xlink:href="#spark"/>
+          <use xlink:href="#spark" transform="translate(33 -29) scale(.4)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,62 +1,25 @@
-# Skills
+# ![Oidaho · Agent Skills](.github/assets/cover.svg)
 
-Коллекция переиспользуемых скиллов для ИИ-агентов: разработки, работы с текстами и других задач. Каждый скилл содержит инструкции для агента и оформлен по открытому стандарту [Agent Skills](https://agentskills.io/specification).
+<p align="center">
+  <a href="https://agentskills.io/specification"><img alt="Agent Skills" src="https://img.shields.io/badge/-Agent_Skills-8ADEFF?style=flat-square&amp;logo=markdown&amp;logoColor=8ADEFF&amp;labelColor=192C42"></a>
+  <a href="LICENSE"><img alt="Apache License 2.0" src="https://img.shields.io/badge/license-Apache_2.0-C1D5E7?style=flat-square&amp;labelColor=192C42"></a>
+</p>
 
-## Каталог
+A collection of reusable Markdown instructions for AI agents. Each skill follows the open [Agent Skills](https://agentskills.io/specification) format so you can use it across tools and projects.
 
-| Скилл | Для чего |
-| --- | --- |
-| [python-development](skills/python-development/SKILL.md) | Разработка, исправление и проверка Python-кода. |
-| [text-work](skills/text-work/SKILL.md) | Написание и редактирование текстов, составление расписаний. |
+## Quick start
 
-Скиллы дополняют возможности агента и не заменяют инструкции пользователя или правила конкретного проекта.
-
-## Установка в Codex
-
-Склонируйте репозиторий и перейдите в его каталог. Скопируйте нужные папки скиллов в `~/.agents/skills`: Codex обнаруживает скиллы в этом пользовательском каталоге. В примерах ниже устанавливаются оба скилла; если целевая папка уже существует, её содержимое не перезаписывается.
-
-PowerShell:
-
-```powershell
-$destination = Join-Path $HOME '.agents/skills'
-New-Item -ItemType Directory -Force -Path $destination | Out-Null
-foreach ($skill in @('python-development', 'text-work')) {
-    $target = Join-Path $destination $skill
-    if (Test-Path -LiteralPath $target) {
-        Write-Warning "Пропущен существующий скилл: $target"
-    } else {
-        Copy-Item -Recurse -LiteralPath (Join-Path 'skills' $skill) -Destination $target
-    }
-}
-```
-
-macOS / Linux:
+With Node.js 22.20 or later, run the [Skills CLI](https://github.com/vercel-labs/skills#install-a-skill) in your project and choose your skills and agents.
 
 ```sh
-mkdir -p "$HOME/.agents/skills"
-for skill in python-development text-work; do
-  if [ -e "$HOME/.agents/skills/$skill" ]; then
-    printf 'Пропущен существующий скилл: %s\n' "$skill"
-  else
-    cp -R "skills/$skill" "$HOME/.agents/skills/$skill"
-  fi
-done
+npx skills add Oidaho/Skills
 ```
 
-После установки перезапустите Codex или начните новую сессию, чтобы он обнаружил скиллы. Их можно вызвать явно как `$python-development` и `$text-work`; агент также может выбрать подходящий скилл по описанию. Для других агентов используйте их документацию по установке Agent Skills.
+Name the skill in your prompt and describe the task. For agents without native support, share `SKILL.md` and the relevant files it links to.
 
-## Структура
+## Catalog
 
-```text
-skills/
-  python-development/
-    SKILL.md
-  text-work/
-    SKILL.md
-```
-
-По мере необходимости внутри отдельного скилла можно добавлять `references/`, `scripts/` и `assets/`. Правила добавления и проверки описаны в [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Лицензия
-
-[Apache License 2.0](LICENSE).
+| Skill | Purpose | Examples |
+| :--- | :--- | :--- |
+| [`python-style`](skills/python-style/SKILL.md) | Keep naming, layout, and control flow consistent. | [Browse](skills/python-style/examples/) |
+| [`python-docstrings`](skills/python-docstrings/SKILL.md) | Write Google-style docstrings and clear code comments. | [Browse](skills/python-docstrings/examples/) |
