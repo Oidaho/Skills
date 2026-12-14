@@ -66,9 +66,10 @@ add distinct information. For async functions and generators, verify resolved or
 yielded types and any material execution timing. Include only directly raised
 exceptions that can escape; exclude internally handled and merely propagated errors.
 For properties, allow only a one-line summary. For class methods, omit `cls`;
-for overloads, keep documentation on the implementation only. Preserve the fixed
-constructor summary and its no-description rule. Check terminology consistency
-and update descriptions affected by behavior changes.
+for overloads, keep documentation on the implementation only. Verify that each
+`__init__` uses the standard summary in the project's documentation language
+and has no detailed description. Check terminology consistency and update
+descriptions affected by behavior changes.
 Check that literal values and inline code in docstring prose use single backticks while
 Google-style structural labels retain their normal format. Confirm that changes
 stay within scope.

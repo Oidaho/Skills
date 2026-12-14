@@ -70,16 +70,13 @@ object; work occurs during iteration, and iteration ends after the supplied name
 
 ## Constructors
 
-Document `__init__` using the public-method rules for applicable `Args:` and
-`Raises:` sections, with these exceptions:
+Write the `__init__` summary in the project's documentation language, selected
+as described in [SKILL.md](../SKILL.md). Use "Инициализация класса." in Russian,
+"Initialize the class." in English, and the equivalent in other languages.
 
-- Always use the exact summary "Initialize the class." regardless of the project's
-  predominant documentation language.
-- Do not add a detailed description between the summary and sections.
-- Omit `Returns:` because initialization has no meaningful return value.
-
-Use a one-line docstring when no sections apply; do not add padding lines.
-Parameter and exception descriptions follow the normal project-language rule.
+Follow the public-method rules for `Args:` and `Raises:`. Write their descriptions
+in the same language as the summary. Omit the detailed description and `Returns:`.
+Use a one-line docstring when no sections apply.
 
 [Example: constructor](../examples/callables.md#constructor)
 

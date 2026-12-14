@@ -1,6 +1,6 @@
 # Callables examples
 
-These English snippets illustrate documentation structure. Adapt placeholder types
+These snippets illustrate documentation structure. Adapt placeholder types
 and claims to the implementation and use the project documentation language.
 
 ## Generator values
@@ -25,11 +25,11 @@ def iter_names(names: list[str]) -> Iterator[str]:
 ## Constructor
 
 ```python
-def __init__(self, a: int) -> None:
+def __init__(self, timeout: float) -> None:
     """Initialize the class.
 
     Args:
-        a (int): Argument A.
+        timeout (float): Response wait duration in seconds.
     """
     ...
 ```
